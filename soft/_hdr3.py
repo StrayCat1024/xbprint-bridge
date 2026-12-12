@@ -1,0 +1,6 @@
+d = open(r"C:\Users\38110\Documents\deepseek_harness\xb\out\cmp\ref.prn", "rb").read()
+i = d.find(b"\x1b&l0S")
+print(repr(d[i:i+260]))
+j = d.find(b"\x1b*r1A")
+print("---- rows start ----")
+print(repr(d[j:j+160]))

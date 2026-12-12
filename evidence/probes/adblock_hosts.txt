@@ -1,0 +1,73 @@
+# 小白学习打印 —— 广告与统计域名屏蔽表
+# 生成时间 2026-11-29，来源：com.xbxxhz.box 4.54.2 (264MB 官方包) 反编译提取
+#
+# 用法：
+#  1) 路由器支持自定义 hosts / DNS 拦截 -> 直接导入
+#  2) 树莓派/电脑跑 AdGuard Home 或 Pi-hole -> 作为自定义过滤规则导入
+#  3) Windows 本地：追加到 C:\\Windows\\System32\\drivers\\etc\\hosts（需管理员）
+#
+# 注意：以下域名**没有**被屏蔽，属于打印/登录链路，拦了会打不了：
+#  api.xbxxhz.com  epbox.gongfudou.com  appgw.gongfudou.com  cdn-h.gongfudou.com
+#  web.gongfudou.com  servicecenter.gongfudou.com  api.weixin.qq.com  open.weixin.qq.com
+#
+0.0.0.0 3log-api.pangolin-sdk-toutiao.com
+0.0.0.0 5log-api.pangolin-sdk-toutiao-b.com
+0.0.0.0 ad.toutiao.com
+0.0.0.0 api-access.pangolin-sdk-toutiao-b.com
+0.0.0.0 api-access.pangolin-sdk-toutiao.com
+0.0.0.0 api-access.pangolin-sdk-toutiao1.com
+0.0.0.0 applog.bytedance.net
+0.0.0.0 applog.snssdk.com
+0.0.0.0 apps.oceanengine.com
+0.0.0.0 cdn-tos-cn.bytedance.net
+0.0.0.0 gromore.pangolin-sdk-toutiao.com
+0.0.0.0 log.snssdk.com
+0.0.0.0 phoniex.toutiao.com
+0.0.0.0 rtapplog.snssdk.com
+0.0.0.0 rtlog.snssdk.com
+0.0.0.0 scc.bytedance.com
+0.0.0.0 sf3-fe-tos.pglstatp-toutiao.com
+0.0.0.0 success.ctobsnssdk.com
+0.0.0.0 tobapplog.ctobsnssdk.com
+0.0.0.0 toblog.ctobsnssdk.com
+0.0.0.0 gdt.qq.com
+0.0.0.0 appinfo.gdt.qq.com
+0.0.0.0 pms.mb.qq.com
+0.0.0.0 ai.login.umeng.com
+0.0.0.0 alogsus.umeng.com
+0.0.0.0 alogus.umeng.com
+0.0.0.0 aspect-upush.umeng.com
+0.0.0.0 ccs.umeng.com
+0.0.0.0 cnlogs.umeng.com
+0.0.0.0 deeplink.umeng.com
+0.0.0.0 errlog.umeng.com
+0.0.0.0 errlogos.umeng.com
+0.0.0.0 errnewlog.umeng.com
+0.0.0.0 errnewlogos.umeng.com
+0.0.0.0 log.umeng.com
+0.0.0.0 mobile.umeng.com
+0.0.0.0 oauth2.umeng.com
+0.0.0.0 pslog.umeng.com
+0.0.0.0 pre-aaid.umeng.com
+0.0.0.0 pre-msg.umengcloud.com
+0.0.0.0 pre-ucc.umeng.com
+0.0.0.0 preulogs.umeng.com
+0.0.0.0 resolve.umeng.com
+0.0.0.0 sss.umeng.com
+0.0.0.0 ucc.umeng.com
+0.0.0.0 ulogs.umeng.com
+0.0.0.0 ulogs.umengcloud.com
+0.0.0.0 utoken.umeng.com
+0.0.0.0 adtracker.medproad.com
+0.0.0.0 creative.medproad.com
+0.0.0.0 qcwx.medproad.com
+0.0.0.0 dp.funlinkads.com
+0.0.0.0 dsp.1rtb.com
+0.0.0.0 sdk-report.1rtb.com
+0.0.0.0 sdk.1rtb.net
+0.0.0.0 adsdk.richmob.cn
+0.0.0.0 sdk.richmob.cn
+0.0.0.0 sdkapi.richmob.cn
+0.0.0.0 tbc-svc.hnqsmz.com
+0.0.0.0 test-tbc-svc.hnqsmz.com
+0.0.0.0 vista.divms.cn

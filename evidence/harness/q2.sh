@@ -1,0 +1,1 @@
+cd /root/hplip && grep -rn 'printable_width' prnt/hpcups/*.cpp | head -20; echo ---; grep -rn 'orientation' prnt/hpcups/*.cpp | head -20; echo ---; grep -rn 'printable_width' prnt/hpcups/*.h | head

@@ -1,0 +1,1 @@
+cd /root/hplip && grep -rn 'landscape' prnt/hpcups/*.cpp prnt/hpcups/*.h | head -20; echo ---; grep -rn 'l1O' prnt/hpcups/ | head

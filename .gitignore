@@ -1,0 +1,17 @@
+# 本地产物与第三方大文件（不进仓库）
+# 厂商原版 APK：逆向用素材，不属于本项目源码
+apk/
+# 逆向工具 jadx / apktool / pcapdroid
+tools/
+# 开发过程截图
+soft/shots/
+# 桌面版打包产物，走 Releases
+soft/dist/*.exe
+soft/dist/*.zip
+__pycache__/
+*.pyc
+soft/android/build/
+soft/android/out/
+*.bin
+*.raw
+*.pcap
